@@ -145,6 +145,14 @@ p{margin:0 0 14px}
 .local-zips p{font-size:13px;color:#6b4a5e}
 
 /* ---------- reviews + faq ---------- */
+.reviews{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.review{display:flex;gap:12px;margin:0;align-items:flex-start}
+.review .avatar{width:64px;height:64px;border-radius:50%;object-fit:cover;flex:none}
+.review .stars{color:#f5a623;letter-spacing:2px;font-size:15px;line-height:1}
+.review p{margin:6px 0}
+.review span{color:#c2187a;font-size:13px}
+@media(max-width:700px){.reviews{grid-template-columns:1fr}}
+
 .duo.split{grid-template-columns:1fr 1fr}
 .review,.faq{background:#fff;border:1px solid #efd6e2;border-radius:12px;padding:18px;margin:10px 0}
 .review strong{display:block;color:#4a0a3f;margin-bottom:6px}
